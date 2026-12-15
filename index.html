@@ -73,15 +73,15 @@ footer{color:var(--mu);font-size:14px;padding:30px 0 50px;display:flex;justify-c
 <div class="glow"></div>
 <div class="w">
 <header><div class="logo">Desk<b>Pulse</b></div>
-<nav><a class="hide" href="#features">Возможности</a><a class="hide" href="#claude">Claude Code</a><a class="hide" href="#how">Как начать</a><a class="hide" href="#faq">Вопросы</a><span class="btn off" style="padding:9px 18px;font-size:14px">Скоро</span></nav></header>
+<nav><a class="hide" href="#features">Возможности</a><a class="hide" href="#claude">Claude Code</a><a class="hide" href="#how">Как начать</a><a class="hide" href="#faq">Вопросы</a><a class="btn" href="#download" style="padding:9px 18px;font-size:14px">Скачать</a></nav></header>
 
 <div class="hero">
 <div>
 <div class="eyebrow">● Бесплатно · без аккаунтов · без облака</div>
 <h1>Ваш ПК —<br><span>всегда перед глазами</span></h1>
 <p class="lead">Температуры, загрузка, видеокарта, вентиляторы, пинг. Громкость, музыка и подтверждение запросов Claude Code — прямо с телефона, по вашей Wi‑Fi сети.</p>
-<div class="btns"><span class="btn off">Скоро: скачивание</span><a class="btn s" href="#demo">Смотреть демо ↓</a></div>
-<div class="plat"><b>Windows 10 и 11</b> · iPhone (iOS 16.4+) · Android 7.0+</div>
+<div class="btns"><a class="btn" href="#download">Скачать</a><a class="btn s" href="#demo">Смотреть демо ↓</a></div>
+<div class="plat"><b>Windows 10 и 11</b> · Android 7.0+ · iPhone: скоро</div>
 </div>
 <div class="stage" id="demo">
 <div class="phone"><iframe src="demo/?v=4" title="Демо DeskPulse" loading="lazy"></iframe></div>
@@ -146,7 +146,7 @@ footer{color:var(--mu);font-size:14px;padding:30px 0 50px;display:flex;justify-c
 <p class="sub">Никаких сложных настроек. Телефон и ПК должны быть в одной Wi‑Fi сети.</p>
 <div class="steps">
 <div class="c"><h3>Установите на ПК</h3><p>Запустите установщик для Windows. Агент появится в трее и будет стартовать вместе с системой. Если Windows покажет предупреждение SmartScreen, нажмите «Подробнее» → «Выполнить в любом случае».</p></div>
-<div class="c"><h3>Поставьте приложение</h3><p>Установите DeskPulse на iPhone или Android.</p></div>
+<div class="c"><h3>Поставьте приложение</h3><p>Скачайте и установите DeskPulse на Android. Версия для iPhone появится позже.</p></div>
 <div class="c"><h3>Наведите камеру на QR</h3><p>Откройте ярлык DeskPulse на ПК, отсканируйте код — телефон подключён.</p></div>
 </div>
 </section>
@@ -159,17 +159,19 @@ footer{color:var(--mu);font-size:14px;padding:30px 0 50px;display:flex;justify-c
 <details><summary>Какие данные видит приложение?</summary><p>Показатели вашего ПК: температуры, загрузка, частоты, память, сеть, запущенные программы. Они передаются только между вашим ПК и вашим телефоном.</p></details>
 <details><summary>Windows показывает предупреждение при установке. Это безопасно?</summary><p>Это окно SmartScreen: оно появляется у любой новой программы, у которой ещё нет платной цифровой подписи издателя. Нажмите «Подробнее» → «Выполнить в любом случае». Мы работаем над подписью установщика.</p></details>
 <details><summary>Почему не вижу температуры?</summary><p>Температуры процессора и обороты вентиляторов читают встроенные датчики. В установщике оставьте включённой галочку про датчики и один раз подтвердите запрос Windows на права администратора.</p></details>
+<details><summary>Android не даёт установить файл. Что делать?</summary><p>Файл .apk ставится не из магазина, поэтому Android попросит разрешить установку из этого источника (браузера или «Файлов»). Разрешите и повторите. Если Play Protect покажет предупреждение, это обычное сообщение для приложений вне магазина.</p></details>
+<details><summary>А как же iPhone?</summary><p>Версия для iPhone появится позже: для неё нужен платный аккаунт разработчика Apple. Следите за обновлениями в Instagram.</p></details>
 <details><summary>На каких системах работает?</summary><p>ПК: Windows 10 и 11, 64‑бит. Телефон: iOS 16.4+ и Android 7.0+.</p></details>
 <details><summary>Нашёл ошибку или есть идея. Куда писать?</summary><p>В личные сообщения нашего Instagram: <a href="https://www.instagram.com/prilozheniya.s.ii/" style="color:var(--g)" rel="noopener">@prilozheniya.s.ii</a>. Напишите, что случилось, какой у вас телефон и версия Windows, и приложите скриншот.</p></details>
 <details><summary>Как отключить подключение Claude Code?</summary><p>Просто удалите DeskPulse: хуки уберутся автоматически, остальные настройки Claude Code не изменятся.</p></details>
 </section>
 
-<div class="final">
-<h2>Скоро — скачивание DeskPulse</h2>
-<p class="sub">Сейчас мы проверяем сборки, чтобы подключение прошло без проблем. Скачивание откроется совсем скоро.</p>
-<div class="btns" style="justify-content:center"><span class="btn off">Скоро: скачивание</span><a class="btn s" href="https://www.instagram.com/prilozheniya.s.ii/" rel="noopener">Сообщить об ошибке</a></div>
+<div class="final" id="download">
+<h2>Скачать DeskPulse</h2>
+<p class="sub">Бесплатно, без аккаунтов и облака. Сначала установите агент на ПК, затем приложение на телефон.</p>
+<div class="btns" style="justify-content:center"><a class="btn" href="https://github.com/RuslanTV/deskpulse-site/releases/download/v1/DeskPulse-Agent-Setup.exe">Для Windows (установщик)</a><a class="btn" href="https://github.com/RuslanTV/deskpulse-site/releases/download/v1/DeskPulse.apk">Для Android (.apk)</a><span class="btn off">iPhone: скоро</span><a class="btn s" href="https://www.instagram.com/prilozheniya.s.ii/" rel="noopener">Сообщить об ошибке</a></div>
 </div>
 
-<footer><div><b style="color:var(--tx)">DeskPulse</b> — мониторинг ПК на телефоне</div><div>Данные остаются в вашей сети · <a href="https://www.instagram.com/prilozheniya.s.ii/" style="color:inherit" rel="noopener">Баги и идеи: Instagram</a></div></footer>
+<footer><div><b style="color:var(--tx)">DeskPulse</b> — мониторинг ПК на телефоне</div><div>Данные остаются в вашей сети · <a href="https://www.instagram.com/prilozheniya.s.ii/" style="color:inherit" rel="noopener">Баги и идеи: Instagram</a></div><div style="flex-basis:100%;font-size:12px;opacity:.7;margin-top:8px">Датчики оборудования читает <a href="https://github.com/LibreHardwareMonitor/LibreHardwareMonitor" style="color:inherit" rel="noopener">LibreHardwareMonitor</a> (лицензия MPL-2.0), входит в установщик.</div></footer>
 </div>
 </body></html>
